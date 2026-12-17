@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1797522539 source:c:\mycode\liste-inlantuite\main.cpp
+	<iostream>
+	"lista.h"
+
+1797523177 c:\mycode\liste-inlantuite\lista.h
+	<iostream>
+
